@@ -1,0 +1,13 @@
+.env
+.env.*
+*.local
+*.log
+__pycache__/
+*.pyc
+.python-version
+.vscode/
+.idea/
+service-account*.json
+credentials*.json
+secrets*.json
+token*.json
